@@ -1,0 +1,47 @@
+cube-example-apps (2.1.2) unstable; urgency=medium
+
+  * Publish the source at https://github.com/bjoernh/cube-example-apps.
+  * Rewrite the README for libcube; it still described the matrixserver.
+  * Package description: drop cubetestapp and portalcube, which are not built.
+  * No changes to the apps.
+
+ -- Björn Hauffe <oss@64b.de>  Sat, 26 Dec 2026 17:00:00 +0100
+
+cube-example-apps (2.1.1) unstable; urgency=medium
+
+  * New home: git.the-led-cube.de. The package is now published in the Debian
+    registry of the dot organization.
+  * Correct the licence: GPL-3.0, and name all authors.
+
+ -- Björn Hauffe <oss@64b.de>  Sat, 26 Dec 2026 14:55:00 +0100
+
+cube-example-apps (2.1.0) unstable; urgency=medium
+
+  * Minor version bump for the coordinated LED Cube 2.0 release
+    (gamepad-mapping: canonical buttons, device profiles, multiplayer,
+    tier-2 bindings + admin/companion surface).
+
+ -- Björn Hauffe <oss@64b.de>  Mon, 15 Jun 2026 09:11:35 +0200
+
+cube-example-apps (2.0.2) unstable; urgency=medium
+
+  * Snake: add player-count start menu using cube::GameStartMenu; AI fills
+    empty slots.
+  * Fix IMU per-frame snapshot in PixelFlow and PixelFlow2; resolves severe
+    frame-rate regression caused by reading sysfs on every inner loop iteration.
+  * Fix Genetic app loop pacing deadlock and optimise random generator.
+  * Fix Breakout3D CubeApp registration name (was mismatched, causing
+    launch failures via cubed).
+  * Persist Snake high score robustly (recursive directory creation).
+  * Persist Breakout3D high score to /var/lib/cube/apps/breakout3d/.
+  * Update install path for all apps to /usr/libexec/cube/apps/.
+
+ -- Björn Hauffe <oss@64b.de>  Tue, 02 Jun 2026 17:01:12 +0200
+
+cube-example-apps (2.0.0) unstable; urgency=medium
+
+  * Initial Debian packaging for LED Cube example applications.
+  * Migrated all applications to libcube 2.0 with clean C++20 and standalone builds.
+  * Added manifest.toml and schema.toml configuration for every application.
+
+ -- Björn Hauffe <oss@64b.de>  Sat, 30 May 2026 13:30:00 +0200
